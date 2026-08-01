@@ -1,0 +1,53 @@
+# Gradle & Build Output
+.gradle/
+build/
+**/build/
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+
+# Kotlin & KSP
+.kotlin/
+.ksp/
+
+# Local Configuration & Environment
+local.properties
+
+# IDE & Editor Configuration
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+
+# OS / System Files
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.log
+*.old
+*.bak
+
+# Rust / Cargo
+/target/
+**/target/
+rust/target/
+*.rs.bk
+
+# Android Captures & Native Builds
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Keystores & Credentials
+*.keystore
+*.jks
+*.p12
+*.pem
+*.pk8

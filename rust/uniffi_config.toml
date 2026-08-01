@@ -1,0 +1,5 @@
+[crate-roots]
+webrecon_core = "src/lib.rs"
+
+[crates.webrecon_core]
+bindings = { kotlin = true, swift = true }

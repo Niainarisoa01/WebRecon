@@ -1,0 +1,10 @@
+# UniFFI bindings configuration for webrecon_core.
+#
+# omit_checksums: Disable the startup "API checksum" integrity check.
+# Required because of a UniFFI 0.32.0 bug: when a function checksum exceeds
+# i16::MAX (32767) the generated Kotlin compares the sign-extended Int returned
+# by JNA against the unsigned u16 literal, so the check spuriously throws
+# "UniFFI API checksum mismatch" on AArch64 even though the bindings and the
+# library were generated together and are in perfect sync.
+[bindings.kotlin]
+omit_checksums = true

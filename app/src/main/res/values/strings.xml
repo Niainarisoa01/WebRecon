@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">WebRecon</string>
+    <string name="scan_button">Start Recon</string>
+    <string name="clear_button">Clear</string>
+    <string name="settings_button">Settings</string>
+    <string name="target_url_hint">Enter target URL (e.g., example.com)</string>
+    <string name="custom_ports_hint">Custom ports (comma separated): 80,443,8080</string>
+    <string name="wordlist_hint">Wordlist file path (optional)</string>
+    <string name="include_subdomains">Include Subdomains</string>
+    <string name="include_ports">Include Port Scan</string>
+    <string name="include_tech">Include Tech Detection</string>
+    <string name="scan_in_progress">Scanning...</string>
+    <string name="scan_complete">Scan Complete</string>
+    <string name="no_results">No results yet. Enter a target and tap Start Recon.</string>
+    <string name="dns_tab">DNS</string>
+    <string name="http_tab">HTTP</string>
+    <string name="ports_tab">Ports</string>
+    <string name="ssl_tab">SSL/TLS</string>
+    <string name="subdomains_tab">Subdomains</string>
+    <string name="tech_tab">Tech</string>
+    <string name="errors_tab">Errors</string>
+</resources>
